@@ -1,0 +1,33 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main circular hand shape -->
+  <defs>
+    <linearGradient id="handGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066CC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#004499;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rainbowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF0000;stop-opacity:1" />
+      <stop offset="16%" style="stop-color:#FF7F00;stop-opacity:1" />
+      <stop offset="32%" style="stop-color:#FFFF00;stop-opacity:1" />
+      <stop offset="48%" style="stop-color:#00FF00;stop-opacity:1" />
+      <stop offset="64%" style="stop-color:#0000FF;stop-opacity:1" />
+      <stop offset="80%" style="stop-color:#4B0082;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#9400D3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Hand/Spiral shape -->
+  <path d="M 100 30 Q 140 50 150 90 Q 155 115 140 135 Q 120 155 90 150 Q 60 145 55 115 Q 50 90 65 70 Q 80 50 100 50 L 100 70 Q 85 70 80 85 Q 75 100 82 115 Q 90 125 105 125 Q 120 125 125 110 Q 130 95 125 75 L 120 45 Q 130 45 140 50" 
+        fill="url(#handGradient)" />
+
+  <!-- Inner spiral fingers -->
+  <path d="M 110 65 Q 115 75 112 90 Q 108 100 100 100" 
+        stroke="url(#handGradient)" stroke-width="3" fill="none" stroke-linecap="round" />
+  <path d="M 115 55 Q 125 70 120 85 Q 115 95 105 95" 
+        stroke="url(#handGradient)" stroke-width="3" fill="none" stroke-linecap="round" />
+  <path d="M 120 50 Q 135 65 130 85 Q 123 98 110 98" 
+        stroke="url(#handGradient)" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Rainbow accent line -->
+  <line x1="30" y1="170" x2="170" y2="170" stroke="url(#rainbowGradient)" stroke-width="6" stroke-linecap="round" />
+</svg>
